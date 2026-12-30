@@ -11,7 +11,7 @@
   ╚═══╝  ╚═╝ ╚═════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=620&lines=full-stack+developer+%2F%2F+automation+engineer;cebu+city%2C+philippines;next.js+%7C+typescript+%7C+supabase+%7C+python;booking+platforms+%E2%86%92+ai+agents+%E2%86%92+network+infra;cat+%2Fdev%2Fpassion+%7C+grep+%22drums%22)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FF41&background=00000000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Victor+%E2%80%94+full-stack+developer;Solutions+Dev+Specialist+%40+Topline+Hi-Tech;Freelance+automation+%26+AI+agent+engineer;Booking+apps+%E2%86%92+AI+agents+%E2%86%92+network+infra;Drummer+%26+co-founder%2C+KIDZ+THESE+DAYS+%F0%9F%A5%81)](https://git.io/typing-svg)
 
 </div>
 
@@ -88,22 +88,22 @@ band KIDZ THESE DAYS, an auto-splitting rehearsal recorder, and fan-facing tools
 
 ### ─── stack ────────────────────────────────────────────
 
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=00ff41)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00ff41)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00ff41)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=00ff41)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00ff41)
+**frontend & product**
+
+![Skills](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vercel)
+
+**backend & agents**
+
+![Skills](https://skillicons.dev/icons?i=nodejs,python,postgres,git,github)
+
+**infra & deployment**
+
+![Skills](https://skillicons.dev/icons?i=docker,terraform,aws,nginx,linux)
+
 ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=00ff41)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00ff41)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=00ff41)
 ![Fastify](https://img.shields.io/badge/Fastify-0d1117?style=flat-square&logo=fastify&logoColor=00ff41)
 ![Zod](https://img.shields.io/badge/Zod-0d1117?style=flat-square&logo=zod&logoColor=00ff41)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=00ff41)
-![Terraform](https://img.shields.io/badge/Terraform-0d1117?style=flat-square&logo=terraform&logoColor=00ff41)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonaws&logoColor=00ff41)
-![nginx](https://img.shields.io/badge/nginx-0d1117?style=flat-square&logo=nginx&logoColor=00ff41)
 ![FreeRADIUS](https://img.shields.io/badge/FreeRADIUS-0d1117?style=flat-square&logo=linux&logoColor=00ff41)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=00ff41)
 
 </div>
 
@@ -126,12 +126,21 @@ $ cat band.txt
 
 ### ─── stats ───────────────────────────────────────────
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=victor-7-ops&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victor-7-ops&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=6" />
+<table>
+<tr>
+<td><img width="100%" src="https://github-readme-stats.vercel.app/api?username=victor-7-ops&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&count_private=true" /></td>
+<td><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victor-7-ops&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=6" /></td>
+</tr>
+<tr>
+<td colspan="2"><img width="100%" src="https://streak-stats.demolab.com?user=victor-7-ops&theme=terminal&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&dates=8B949E&sideLabels=8B949E&currStreakNum=C9D1D9" /></td>
+</tr>
+</table>
 
-### ─── streak ──────────────────────────────────────────
+### ─── contribution snake ───────────────────────────────
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=victor-7-ops&theme=terminal&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&dates=8B949E&sideLabels=8B949E&currStreakNum=C9D1D9)](https://git.io/streak-stats)
+<img src="https://raw.githubusercontent.com/victor-7-ops/victor-7-ops/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake animation" />
+
+<sub>generated on a schedule by <a href="https://github.com/victor-7-ops/victor-7-ops/blob/main/.github/workflows/snake.yml">.github/workflows/snake.yml</a> via <a href="https://github.com/Platane/snk">Platane/snk</a> — appears after the first run</sub>
 
 </div>
 
